@@ -1,0 +1,5 @@
+# Ignore large database files
+*.sqlite
+*.db
+*.zip
+.DS_Store
