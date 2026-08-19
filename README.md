@@ -1,3 +1,6 @@
+![E-Commerce Executive Dashboard](dashboard_preview.png)
+
+
 \# Brazilian E-Commerce (Olist) SQL Data Analysis
 
 
