@@ -61,3 +61,4 @@ An end-to-end exploratory and analytical SQL project evaluating e-commerce perfo
 
 3\. Run the scripts inside `queries/` against the connected database.
 
+Learning Disclosure: Completed as part of my self-taught Data Analytics roadmap. Queries and formulas were developed with assistance from AI for debugging and concept explanation as I build my independent SQL and Excel problem-solving skills.
